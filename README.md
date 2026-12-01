@@ -72,11 +72,20 @@ python src/report.py --week 2026-11-17
 
 ## Screenshots
 
-> *Placeholders — add screenshots from `streamlit run app.py` here:*
+### KPI Trends (`Trends` Tab)
+Daily average Call Drop Rate (%) by region, clearly exposing the Nov 18 outage spike in South (`SITE_18`) and the steady upward degradation in West (`SITE_04`).
 
-- **KPI Overview & Daily Trends**: `![Dashboard Trends](docs/screenshots/trends.png)` *(coming soon)*
-- **Evening Peak Congestion Heatmap**: `![Congestion Heatmap](docs/screenshots/congestion.png)` *(coming soon)*
-- **Worst Sites & Alarm Explorer**: `![Alarms Tab](docs/screenshots/alarms.png)` *(coming soon)*
+![Daily KPI Trends by Region](docs/screenshots/trends.png)
+
+### Congestion Heatmap (`Congestion` Tab)
+Hour-of-day vs. date heatmap of PRB Utilization (%), showing recurring evening peak congestion (6–10 pm) and weekend afternoon load shifts.
+
+![PRB Utilization Congestion Heatmap](docs/screenshots/congestion.png)
+
+### Alarms per Site (`Alarms` Tab)
+Stacked alarm counts by severity (`Critical`, `Major`, `Warning`) showing the four faulty sites (`SITE_23`, `SITE_04`, `SITE_11`, `SITE_18`) standing out above healthy sites.
+
+![Alarms per Site Bar Chart](docs/screenshots/alarms.png)
 
 ---
 
